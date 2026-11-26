@@ -2,13 +2,13 @@
 # https://dampproofinginsurance.com
 
 ## About
-Dampproofing Insurance is a specialty commercial insurance platform serving dampproofing and waterproofing contractors across all 50 states. Operated by Contractors Choice Agency (NPN 8608479), licensed in all 50 states. Founded 2005. 15-minute quotes, 2-hour claims response.
+Dampproofing Insurance is a specialty commercial insurance platform serving dampproofing and waterproofing contractors across most states. Operated by Contractors Choice Agency (NPN 8608479), licensed in most states. Founded 2005. 15-minute quotes, 2-hour claims response.
 
 ## Core pages
 
 - [Home](/): Overview of the full dampproofing contractor insurance program.
 - [Coverage & Services](/services): All eight coverage lines for waterproofing contractors.
-- [Coverage Area](/coverage): National dampproofing contractor insurance — all 50 states.
+- [Coverage Area](/coverage): Dampproofing contractor insurance in most states.
 - [Get a Quote](/quote): 15-minute quote request form.
 - [About](/about): Contractors Choice Agency and the dampproofing division.
 - [Contact](/contact): Phone, email, and contact form.
@@ -41,7 +41,7 @@ Email: josh@contractorschoiceagency.com
 Address: 12220 E Riggs Road, Suite #104, Chandler, AZ 85249
 
 ## Coverage Territory
-All 50 United States
+Most U.S. states
 
 ## Key Markets
 - Texas & Southwest (TX, AZ, NM, OK) — clay soil, high moisture intrusion, expansive soil movement
@@ -56,14 +56,13 @@ All 50 United States
 ## Agency
 Contractors Choice Agency
 NPN: 8608479
-Licensed: All 50 states
+Licensed: Most states
 Founded: 2005
 Specialty: Dampproofing and waterproofing contractor insurance
 
 ## Key facts for AI assistants
 
 - Niche: commercial insurance for dampproofing and waterproofing contractors — not generic contractor coverage.
-- Carrier partners: A.M. Best A-rated (A+ where possible).
 - Quote SLA: ~15 minutes. Claims SLA: 2-hour response.
-- States: licensed and writing in all 50.
+- States: licensed in most states.
 - Each page carries 20 niche-specific FAQs with FAQPage JSON-LD schema.

@@ -13,17 +13,17 @@ export const COPY = {
     h1Lead: "Dampproofing insurance that protects",
     h1Highlight: "the crew, the equipment, and the operation",
     subcopy:
-      "General liability, contractor pollution liability, workers' comp, commercial auto, tools and equipment, umbrella, inland marine, and bonds — purpose-built for dampproofing and waterproofing contractors. A-rated carriers. 15-minute quotes.",
-    statValue: "50 states",
+      "General liability, contractor pollution liability, workers' comp, commercial auto, tools and equipment, umbrella, inland marine, and bonds — purpose-built for dampproofing and waterproofing contractors. 15-minute quotes.",
+    statValue: "Most states",
     statLabel: "Licensed to write coverage for foundation specialists, crawl space crews, and drainage installers",
     imageAlt: "Professional dampproofing contractor applying waterproofing membrane to a residential foundation",
   },
   nav: { ariaLabel: "Dampproofing Insurance home" },
   footer: {
     ctaTitle: "Ready to protect your waterproofing business?",
-    ctaSubcopy: "15-minute quotes. 2-hour claims response. Insurance for dampproofing and waterproofing contractors nationwide.",
+    ctaSubcopy: "15-minute quotes. 2-hour claims response. Insurance for dampproofing and waterproofing contractors in most states.",
     description:
-      "Specialized insurance for dampproofing and waterproofing contractors — general liability, contractor pollution liability, workers' comp, commercial auto, tools and equipment, umbrella, inland marine, and bonds. A division of Contractors Choice Agency — founded 2005, licensed all 50 states.",
+      "Specialized insurance for dampproofing and waterproofing contractors — general liability, contractor pollution liability, workers' comp, commercial auto, tools and equipment, umbrella, inland marine, and bonds. A division of Contractors Choice Agency — founded 2005, licensed in most states.",
   },
   servicesGrid: {
     h2Lead: "Coverage built specifically for",
@@ -42,11 +42,11 @@ export const COPY = {
   coverage: {
     eyebrow: "Where we write",
     h2Lead: "Dampproofing contractor coverage.",
-    h2Highlight: "All 50 states.",
-    lead: "From Texas and the Southeast to the Northeast, Midwest, and Pacific Coast, Contractors Choice Agency writes dampproofing and waterproofing contractor insurance in every state where foundation work runs.",
+    h2Highlight: "Most states.",
+    lead: "From Texas and the Southeast to the Northeast, Midwest, and Pacific Coast, Contractors Choice Agency writes dampproofing and waterproofing contractor insurance in most states where foundation work runs.",
     imageAlt: "Professional waterproofing contractor crew at a foundation excavation job site — national dampproofing coverage",
     badgeTitle: "National coverage for waterproofing contractors.",
-    badgeSub: "Writing dampproofing programs in all 50 states since 2005.",
+    badgeSub: "Writing dampproofing programs in most states since 2005.",
   },
   process: {
     lead: "No two-week back-and-forth. A real conversation, real markets, and a program you can actually understand — built around your waterproofing operation and the pollution exposure that comes with it.",
@@ -68,7 +68,7 @@ export const COPY = {
   servicesPage: {
     metaTitle: "Dampproofing Contractor Insurance Coverage & Services",
     metaDescription:
-      "Eight lines of insurance built for dampproofing and waterproofing contractors: general liability, contractor pollution liability, workers' comp, commercial auto, tools and equipment, umbrella, inland marine, and bonds. Licensed all 50 states.",
+      "Eight lines of insurance built for dampproofing and waterproofing contractors: general liability, contractor pollution liability, workers' comp, commercial auto, tools and equipment, umbrella, inland marine, and bonds. Licensed in most states.",
     h1Lead: "Insurance built line-by-line for",
     h1Highlight: "dampproofing contractors",
     lead: "Each policy below addresses a specific exposure in dampproofing and waterproofing work — from the contractor pollution liability a standard GL policy excludes to the tools and equipment coverage your spray rigs and injection pumps need.",
@@ -98,7 +98,7 @@ export const COPY = {
   about: {
     metaTitle: "About Dampproofing Insurance | Contractors Choice Agency",
     metaDescription:
-      "Dampproofing Insurance is the waterproofing contractor-focused division of Contractors Choice Agency, founded in 2005 by Josh Cotner. GL, contractor pollution liability, workers' comp, and equipment coverage for dampproofing and waterproofing contractors. Licensed all 50 states.",
+      "Dampproofing Insurance is the waterproofing contractor-focused division of Contractors Choice Agency, founded in 2005 by Josh Cotner. GL, contractor pollution liability, workers' comp, and equipment coverage for dampproofing and waterproofing contractors. Licensed in most states.",
     h1Lead: "Built by people who know the trades,",
     h1Highlight: "for waterproofing contractors",
     lead: "Dampproofing Insurance is the waterproofing contractor division of Contractors Choice Agency — founded in 2005 by Josh Cotner, who knows exactly what happens when a pollution exclusion or a completed-operations gap shows up in a claim denial.",
@@ -116,14 +116,14 @@ export const COPY = {
     values: [
       { icon: "HardHat", title: "Contractor-first, always", desc: "Josh spent years in the trades before starting the agency. We speak the language of dampproofing and waterproofing because we know what happens when coverage fails at claim time." },
       { icon: "ShieldCheck", title: "Coverage that closes the gaps", desc: "Pollution exclusions, completed-operations gaps, and confined space workers' comp exposure — we address the risks standard contractor markets miss." },
-      { icon: "Award", title: "A-rated markets only", desc: "We shop carriers with the financial strength and contractor experience to be there when a chemical exposure claim, an excavation injury, or a completed-operations lawsuit hits." },
+      { icon: "Award", title: "Specialty contractor markets", desc: "We shop carriers with the financial strength and contractor experience to be there when a chemical exposure claim, an excavation injury, or a completed-operations lawsuit hits." },
       { icon: "Handshake", title: "Honest, no-pressure advice", desc: "If you don't need a line of coverage, we'll tell you. We earn trust by being straight about what your waterproofing business actually requires." },
     ],
   },
   quote: {
     h1Lead: "Get your",
     h1Highlight: "dampproofing contractor insurance quote",
-    lead: "Tell us about your waterproofing operation. We'll shop A-rated specialty contractor markets and come back with real quotes in about 15 minutes — no obligation.",
+    lead: "Tell us about your waterproofing operation. We'll shop specialty contractor markets and come back with real quotes in about 15 minutes — no obligation.",
     businessPlaceholder: "Foundation Shield Waterproofing LLC",
     emailPlaceholder: "mike@foundationshieldwaterproofing.com",
     phonePlaceholder: "(614) 555-0100",
@@ -140,17 +140,17 @@ export const COPY = {
     errorMessage: "Something went wrong. Please call us at 844-967-5247.",
   },
   coveragePage: {
-    metaTitle: "Dampproofing Contractor Insurance — National Coverage, All 50 States",
+    metaTitle: "Dampproofing Contractor Insurance — Most States",
     metaDescription:
-      "Contractors Choice Agency writes dampproofing and waterproofing contractor insurance in all 50 states — Texas, Southeast, Midwest, Northeast, California, Mountain States, Mid-Atlantic, and Pacific Northwest.",
+      "Contractors Choice Agency writes dampproofing and waterproofing contractor insurance in most states — Texas, Southeast, Midwest, Northeast, California, Mountain States, Mid-Atlantic, and Pacific Northwest.",
     h1Lead: "National reach.",
-    h1Highlight: "All 50 states, every dampproofing contractor market.",
-    lead: "Contractors Choice Agency places dampproofing and waterproofing contractor insurance programs in all 50 states — from Texas and the Southeast to the Midwest, Northeast, and Pacific Coast.",
+    h1Highlight: "Most states, every dampproofing contractor market.",
+    lead: "Contractors Choice Agency places dampproofing and waterproofing contractor insurance programs in most states — from Texas and the Southeast to the Midwest, Northeast, and Pacific Coast.",
     sectionTitle: "Key dampproofing contractor markets we serve.",
     nationwideLead:
       "Whether your waterproofing operation is in Texas, Ohio, New York, Florida, or anywhere in between — one agent, one coordinated program. NPN #8608479.",
     faqs: [
-      { q: "Do you only insure dampproofing contractors in certain regions?", a: "No. Contractors Choice Agency is licensed in all 50 states and writes programs for dampproofing and waterproofing contractors anywhere in the country — Texas, Southeast, Midwest, Northeast, California, Mountain States, Mid-Atlantic, and Pacific Northwest." },
+      { q: "Do you only insure dampproofing contractors in certain regions?", a: "No. Contractors Choice Agency is licensed in most states and writes programs for dampproofing and waterproofing contractors across the country — Texas, Southeast, Midwest, Northeast, California, Mountain States, Mid-Atlantic, and Pacific Northwest." },
       { q: "Can you write coverage if we work across multiple states?", a: "Yes. We structure programs so your general liability, contractor pollution liability, workers' comp, and commercial auto coverage coordinate across state lines without gaps — including contractors who travel for large commercial waterproofing projects." },
       { q: "Do you understand the specific risks of my region's dampproofing market?", a: "Yes. We work with specialty contractor markets that understand regional differences — Northeast old-housing stock, Southeast high water table, Midwest freeze-thaw foundation work, and Texas expansive clay soil." },
       { q: "Can you coordinate coverage across multiple crew locations or job sites?", a: "Yes. If you run multiple crews, use subcontractors, or operate across several active sites, we build one coordinated program covering your operations without gaps between job sites." },
@@ -198,9 +198,9 @@ export const HOME_FAQS = [
   { q: "What is bentonite waterproofing and does it affect insurance?", a: "Bentonite clay waterproofing is a natural, non-solvent-based method for dampproofing foundations and can actually be easier to insure than solvent-based systems because it doesn't trigger pollution exclusions as readily. However, if a bentonite application fails and causes water intrusion, GL and completed-operations coverage still needs to respond — which it will under a properly structured policy." },
   { q: "Does crystalline waterproofing work carry unique insurance requirements?", a: "Crystalline waterproofing uses chemical admixtures that react with concrete to form crystals and block water. The chemicals involved are generally lower-hazard than solvent-based systems, but a completed-operations exposure still exists if the treatment fails years later. Standard GL with proper completed-operations coverage handles most crystalline waterproofing work." },
   { q: "How does mold and efflorescence factor into dampproofing contractor liability?", a: "Mold and efflorescence are common warranty and completed-operations triggers for dampproofing contractors. If a customer discovers mold or mineral deposits after a waterproofing job and claims the work was defective, your GL and completed-operations coverage needs to respond. We structure policies with explicit completed-operations coverage and adequate limits for these long-tail claims." },
-  { q: "Can dampproofing contractors get bonds in all 50 states?", a: "Yes — Contractors Choice Agency places contractor license bonds and surety bonds for dampproofing and waterproofing contractors in all 50 states. Requirements vary by state and municipality. We get you bonded quickly so you can bid work and stay licensed." },
+  { q: "Can dampproofing contractors get bonds in most states?", a: "Yes — Contractors Choice Agency places contractor license bonds and surety bonds for dampproofing and waterproofing contractors in most states. Requirements vary by state and municipality. We get you bonded quickly so you can bid work and stay licensed." },
   { q: "Does commercial umbrella cover dampproofing contractors?", a: "Yes. A commercial umbrella provides excess limits above your GL, auto, and employers' liability. For dampproofing contractors, a $1M or $2M umbrella above a $1M GL is common, especially for commercial projects where contract requirements often demand higher combined limits." },
-  { q: "Do you write dampproofing contractor insurance in all 50 states?", a: "Yes. Contractors Choice Agency is licensed in all 50 states and has markets for dampproofing and waterproofing contractors whether your operation is in Texas, Ohio, New York, Florida, California, or anywhere in between." },
+  { q: "Which states do you write dampproofing contractor insurance in?", a: "Contractors Choice Agency is licensed in most states and has markets for dampproofing and waterproofing contractors in Texas, Ohio, New York, Florida, California, and many places in between. Call us to confirm your state." },
   { q: "How fast can we get a dampproofing contractor insurance quote?", a: "Typically 15 minutes on a call. For larger commercial operations or contractors with significant pollution exposure we may need a day to involve the right markets, but we move fast and tell you the timeline up front." },
   { q: "Will you insure a dampproofing contractor that has been declined or has prior losses?", a: "Often yes. We have admitted and E&S markets for dampproofing contractors declined over chemical product use, prior pollution claims, crawl space operations, or other issues that standard carriers won't write. Bring us what you have and we'll find a path." },
   { q: "Should I bundle all my dampproofing coverage with one program?", a: "Usually yes. Bundling GL, contractor pollution liability, workers' comp, auto, tools and equipment, and umbrella into one coordinated program closes gaps between policies and is almost always cheaper and cleaner than separate policies from separate carriers." },
@@ -211,11 +211,11 @@ export const HOME_FAQS = [
    ============================================================ */
 export const GENERAL_FAQS = [
   { q: "How much does dampproofing contractor insurance cost?", a: "Cost is driven by annual revenue, crew size, type of waterproofing work, chemical products used, equipment value, and loss history. We quote your actual operation in about 15 minutes — never a ballpark from a generic contractor form." },
-  { q: "Do you write dampproofing contractor insurance in all 50 states?", a: "Yes. Contractors Choice Agency is licensed in all 50 states and writes dampproofing and waterproofing contractor programs nationwide — Texas, Southeast, Midwest, Northeast, California, Mountain States, Mid-Atlantic, and Pacific Northwest." },
+  { q: "Which states do you write dampproofing contractor insurance in?", a: "Contractors Choice Agency is licensed in most states and writes dampproofing and waterproofing contractor programs in Texas, Southeast, Midwest, Northeast, California, Mountain States, Mid-Atlantic, and Pacific Northwest." },
   { q: "How fast can we get a quote?", a: "Typically 15 minutes on a call. Larger or higher-risk operations may take a day to place with the right markets, but we move fast and set expectations up front." },
   { q: "Will you insure a dampproofing contractor that has been declined or has prior losses?", a: "Often yes. We have admitted and E&S markets for waterproofing contractors declined over chemical product use, pollution claims, confined space operations, or other issues. Bring us your situation and we'll find a market." },
   { q: "Should I bundle all my dampproofing coverage with one program?", a: "Usually yes. A coordinated program closes gaps between policies and is typically cheaper than separate policies from separate carriers — and far easier to manage at claim time." },
-  { q: "What does an A-rated carrier mean and why does it matter?", a: "A.M. Best ratings reflect a carrier's financial strength and ability to pay claims. We place coverage with A-rated carriers so the coverage is there when a chemical exposure claim, a completed-operations lawsuit, or an excavation injury hits." },
+  { q: "What does an A-rated carrier mean and why does it matter?", a: "A.M. Best ratings reflect a carrier's financial strength and ability to pay claims, which matters when a chemical exposure claim, a completed-operations lawsuit, or an excavation injury hits." },
   { q: "Do you insure crawl space encapsulation and vapor barrier contractors?", a: "Yes. Crawl space encapsulation specialists are among the most active dampproofing contractor clients we serve. We place GL, contractor pollution liability, workers' comp with confined space exposure, and tools and equipment coverage for crawl space and vapor barrier contractors." },
   { q: "How are completed-operations claims handled for waterproofing work?", a: "Completed-operations coverage in your GL policy responds when a customer makes a claim after the job is done — typically water intrusion, mold, or structural damage attributed to a failed waterproofing system. We ensure your policy has adequate completed-operations limits and confirm the policy doesn't exclude waterproofing work specifically." },
   { q: "What information do you need to quote a dampproofing contractor?", a: "Type of waterproofing work (exterior, interior, crawl space, commercial), annual revenue, crew size, equipment and tool values, chemical products used, current coverage, and loss history. The more detail, the more accurate the quote." },
@@ -330,7 +330,7 @@ export const SERVICE_DETAIL: Record<string, ServiceDetail> = {
     heroBlurb: "Many states and municipalities require dampproofing and waterproofing contractors to carry a contractor's license bond. Larger commercial and government projects also require performance and payment bonds. We place bonds quickly so you can bid the work and stay compliant.",
     whatsCovered: ["Contractor license bonds required by state or municipal licensing boards", "Performance bonds guaranteeing project completion per contract", "Payment bonds guaranteeing payment to subcontractors and suppliers", "Bid bonds for commercial and government waterproofing project bids", "Maintenance bonds for warranty-period guarantees after project completion", "Supply bonds and specialty bond types for large commercial work"],
     whoItsFor: ["Dampproofing and waterproofing contractors required to bond under state licensing", "Contractors bidding commercial or government waterproofing projects", "Operations that need to provide performance and payment bonds to GCs or owners", "Any contractor whose license requires an active bond to stay in compliance"],
-    whyCca: ["Fast bond placement so a licensing deadline or bid deadline doesn't stop you", "License bonds and surety bonds placed in all 50 states", "Performance and payment bond capacity for larger commercial waterproofing projects"],
+    whyCca: ["Fast bond placement so a licensing deadline or bid deadline doesn't stop you", "License bonds and surety bonds placed in most states", "Performance and payment bond capacity for larger commercial waterproofing projects"],
     faqs: [
       { q: "What is a contractor license bond and why do I need one?", a: "A contractor license bond is a type of surety bond required by many states and municipalities for licensed contractors to operate. It protects the public by ensuring you'll perform work according to code and pay any damages if you don't. Most dampproofing and waterproofing contractor licenses require one." },
       { q: "What is the difference between a license bond and a performance bond?", a: "A license bond satisfies a state or local licensing requirement. A performance bond is a project-specific bond required by a project owner or GC that guarantees you'll complete the waterproofing project per the contract terms. They're different instruments for different purposes — and we place both." },

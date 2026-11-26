@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     title: `${SITE.name} | Contractors Choice Agency`,
     description:
-      "Specialized insurance for dampproofing and waterproofing contractors — GL, contractor pollution liability, workers' comp, commercial auto, tools and equipment, umbrella, inland marine, and bonds. Licensed all 50 states. 15-minute quotes.",
+      "Specialized insurance for dampproofing and waterproofing contractors — GL, contractor pollution liability, workers' comp, commercial auto, tools and equipment, umbrella, inland marine, and bonds. Licensed in most states. 15-minute quotes.",
     images: [{ url: "/images/og-image.jpg", width: 1216, height: 640, alt: `${SITE.name} — dampproofing contractor coverage` }],
   },
   twitter: {

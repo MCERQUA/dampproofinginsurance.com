@@ -8,7 +8,7 @@ export const SITE = {
   url: "https://dampproofinginsurance.com",
   tagline: "Coverage Built for Waterproofing Pros",
   description:
-    "Specialized commercial insurance for dampproofing and waterproofing contractors — GL, contractor pollution liability, workers' comp, commercial auto, tools and equipment, umbrella, inland marine, and bonds. All 50 states. 15-minute quotes.",
+    "Specialized commercial insurance for dampproofing and waterproofing contractors — GL, contractor pollution liability, workers' comp, commercial auto, tools and equipment, umbrella, inland marine, and bonds. Licensed in most states. 15-minute quotes.",
   phone: "844-967-5247",
   phoneAlt: "855-336-7189",
   phoneHref: "tel:+18449675247",
@@ -26,7 +26,7 @@ export const SITE = {
   hours: "Mon–Fri 8am–5pm (MST)",
   claimsSla: "2-hour claims response",
   quoteSla: "15-minute quote turnaround",
-  statesLicensed: "All 50 states",
+  statesLicensed: "Most states",
 } as const;
 
 // Niche nouns used in headings, metadata, and component copy
@@ -144,7 +144,7 @@ export const LOCATIONS = [
 ] as const;
 
 export const CREDENTIALS = [
-  { label: "Licensed in all 50 states", icon: "MapPin" },
+  { label: "Licensed in most states", icon: "MapPin" },
   { label: "Founded 2005 — 20+ years", icon: "CalendarCheck" },
   { label: "Dampproofing-specialist agents", icon: "HardHat" },
   { label: "15-minute quote turnaround", icon: "Timer" },
@@ -155,6 +155,5 @@ export const CREDENTIALS = [
 export const STATS = [
   { value: 20, suffix: "+", label: "Years insuring specialty contractors", prefix: "" },
   { value: 15, suffix: " min", label: "Average quote turnaround", prefix: "" },
-  { value: 50, suffix: "", label: "States licensed & writing", prefix: "" },
 ] as const;
 
