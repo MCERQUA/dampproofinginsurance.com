@@ -149,11 +149,10 @@ export const CREDENTIALS = [
   { label: "Dampproofing-specialist agents", icon: "HardHat" },
   { label: "15-minute quote turnaround", icon: "Timer" },
   { label: "2-hour claims response", icon: "Zap" },
-  { label: "A.M. Best A+ carrier partners", icon: "Award" },
+  { label: "Specialty contractor markets", icon: "Award" },
 ] as const;
 
 export const STATS = [
-  { value: 350, suffix: "+", label: "Dampproofing contractors insured nationwide", prefix: "" },
   { value: 20, suffix: "+", label: "Years insuring specialty contractors", prefix: "" },
   { value: 15, suffix: " min", label: "Average quote turnaround", prefix: "" },
   { value: 50, suffix: "", label: "States licensed & writing", prefix: "" },

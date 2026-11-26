@@ -14,8 +14,8 @@ export const COPY = {
     h1Highlight: "the crew, the equipment, and the operation",
     subcopy:
       "General liability, contractor pollution liability, workers' comp, commercial auto, tools and equipment, umbrella, inland marine, and bonds — purpose-built for dampproofing and waterproofing contractors. A-rated carriers. 15-minute quotes.",
-    statValue: "350+",
-    statLabel: "Waterproofing contractors insured — foundation specialists, crawl space crews, and drainage installers",
+    statValue: "50 states",
+    statLabel: "Licensed to write coverage for foundation specialists, crawl space crews, and drainage installers",
     imageAlt: "Professional dampproofing contractor applying waterproofing membrane to a residential foundation",
   },
   nav: { ariaLabel: "Dampproofing Insurance home" },
@@ -110,7 +110,7 @@ export const COPY = {
     valuesTitle: "Four things we won't compromise on.",
     timeline: [
       { year: "2005", title: "Contractors Choice Agency founded", desc: "Josh Cotner opens CCA in Chandler, AZ, after years working in the trades — built to insure contractors and specialty operators the right way." },
-      { year: "15 yrs", title: "Expanded to specialty contractor markets", desc: "After placing programs for dozens of specialty contractor categories, CCA extends expertise to dampproofing and waterproofing contractors with unique pollution and completed-operations exposures." },
+      { year: "15 yrs", title: "Expanded to specialty contractor markets", desc: "CCA extends its specialty contractor expertise to dampproofing and waterproofing contractors with unique pollution and completed-operations exposures." },
       { year: "Today", title: "Dedicated dampproofing division", desc: "Dampproofing Insurance focuses CCA's expertise on waterproofing contractors — operations where contractor pollution liability, completed-operations coverage, and equipment protection are the real risks." },
     ],
     values: [
